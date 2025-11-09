@@ -1,0 +1,52 @@
+[
+  {
+    "question": "Quand a eu lieu la Marche Verte ?",
+    "options": ["1975", "1985", "1965"],
+    "answer": "1975"
+  },
+  {
+    "question": "Qui a lancé la Marche Verte ?",
+    "options": ["Mohammed V", "Hassan II", "Mohammed VI"],
+    "answer": "Hassan II"
+  },
+  {
+    "question": "Combien de volontaires ont participé à la Marche Verte ?",
+    "options": ["350 000", "100 000", "500 000"],
+    "answer": "350 000"
+  },
+  {
+    "question": "Quel drapeau portaient les participants ?",
+    "options": ["Le drapeau marocain", "Le drapeau de l’ONU", "Aucun drapeau"],
+    "answer": "Le drapeau marocain"
+  },
+  {
+    "question": "Quel était le but de la Marche Verte ?",
+    "options": ["Récupérer le Sahara marocain", "Faire un pèlerinage", "Organiser un festival"],
+    "answer": "Récupérer le Sahara marocain"
+  },
+  {
+    "question": "Quelle est la date exacte de La Marche Verte ?",
+    "options": ["16 Novembre", "08 Octobre", "06 Novembre"],
+    "answer": "06 Novembre"
+  },
+  {
+    "question": "D’où sont partis les marcheurs ?",
+    "options": ["Agadir", "Tarfaya", "Casablanca"],
+    "answer": "Tarfaya"
+  },
+  {
+    "question": "Que portaient les participants dans leurs mains ?",
+    "options": ["Le Coran et le drapeau", "Des armes", "Des torches"],
+    "answer": "Le Coran et le drapeau"
+  },
+  {
+    "question": "La Marche Verte était-elle violente ?",
+    "options": ["Non, elle était pacifique", "Oui, très violente", "Un peu violente"],
+    "answer": "Non, elle était pacifique"
+  },
+  {
+    "question": "Quelle ville ont-ils atteint ?",
+    "options": ["Laâyoune", "Dakhla", "Tanger"],
+    "answer": "Laâyoune"
+  }
+]

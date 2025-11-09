@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>La Grande Marche Verte — Quiz Aventure</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="decorative-background"></div>
+  <div class="sun" aria-hidden="true"></div>
+  <img src="assets/flag.png" alt="" class="flag-decoration" aria-hidden="true"/>
+  <div class="sky" aria-hidden="true"></div>
+  <div class="dunes-back" aria-hidden="true"></div>
+  <div class="dunes" aria-hidden="true"></div>
+  <div class="dunes-front" aria-hidden="true"></div>
+
+  <button id="music-toggle" class="sound-icon">🔇</button>
+
+  <main>
+    <section class="menu" id="start-menu" role="dialog" aria-modal="true">
+      <h1>🌟 La Grande Marche Verte 🌟</h1>
+      <p>Un jeu éducatif pour découvrir l’histoire du Maroc !</p>
+      <input id="player-input" type="text" maxlength="25" placeholder="Entre ton prénom" aria-label="Prénom" />
+      <div class="menu-controls">
+        <button id="start-btn">Commencer l'aventure</button>
+      </div>
+    </section>
+
+    <section class="container" id="character-select" style="display:none">
+      <h2>Choisis ton héros</h2>
+      <div class="characters" aria-hidden="false">
+        <img src="assets/boy.png" id="boy" alt="Garçon" class="character" />
+        <img src="assets/girl.png" id="girl" alt="Fille" class="character" />
+      </div>
+      <p class="hint">Clique sur ton personnage pour commencer.</p>
+    </section>
+
+    <section class="container" id="quiz-container" style="display:none">
+      <div class="hud">
+        <div class="hud-left">
+          <img src="" id="hud-character" class="character-icon" alt="" />
+          <div class="player-info">
+            <div id="player-display" class="player-name">Joueur</div>
+            <div id="points">Points: 0</div>
+          </div>
+        </div>
+
+        <div class="progress-container">
+          <div class="progress-label">Progression</div>
+          <div class="progress-bar" aria-hidden="true">
+            <div class="progress" id="progress" style="width:0%"></div>
+          </div>
+        </div>
+      </div>
+
+      <h1>Le Quiz de la Marche Verte</h1>
+      <div id="question-container" class="question-container" aria-live="polite"></div>
+    </section>
+
+    <section class="container" id="result-container" style="display:none">
+      <h1>🎉 Bravo <span id="player-name"></span> ! 🎉</h1>
+      <p id="score"></p>
+      <div class="result-controls">
+        <button id="replay-btn">Rejouer</button>
+      </div>
+    </section>
+  </main>
+
+  <audio id="bg-music" loop preload="auto">
+    <source src="assets/bg-music.mp3" type="audio/mpeg" />
+  </audio>
+  <audio id="correct-sound" src="assets/correct.mp3" preload="auto"></audio>
+  <audio id="wrong-sound" src="assets/wrong.mp3" preload="auto"></audio>
+  <audio id="victory-sound" src="assets/victory.mp3" preload="auto"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
